@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shreya Bhattacharya | Software Engineer</title>
+
+  
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"> -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        /* ================= NAVBAR ================= */
+
+       nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+
+    background: rgba(7, 17, 31, 0.75);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            max-width: 1000px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin-top: 20px;
+            font-size: 17px;
+            line-height: 1.8;
+            color: #cbd5e1;
+        }
+
+
+        /* ================= BUTTON ================= */
+
+        .btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 15px 35px;
+            background: #38bdf8;
+            color: #0f172a;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+        }
+
+
+        /* ================= SECTIONS ================= */
+
+        section {
+            padding: 90px 10%;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+            color: #38bdf8;
+        }
+
+
+        /* ================= ABOUT ================= */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .card h3 {
+            color: #38bdf8;
+            font-size: 22px;
+        }
+
+        .card p {
+            line-height: 1.8;
+            color: #cbd5e1;
+        }
+
+        .highlight-item {
+            margin: 10px 0;
+        }
+
+
+        /* ================= EXPERIENCE ================= */
+
+        .experience-container {
+            max-width: 900px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .experience-card {
+            border-left: 4px solid #38bdf8;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .experience-header h3 {
+            color: #38bdf8;
+            font-size: 23px;
+        }
+
+        .company {
+            font-size: 17px;
+            margin-top: 5px;
+        }
+
+        .date {
+            color: #94a3b8;
+            font-size: 14px;
+            white-space: nowrap;
+        }
+
+        .experience-card ul {
+            padding-left: 20px;
+            line-height: 2;
+            color: #cbd5e1;
+        }
+
+
+        /* ================= PROJECTS ================= */
+
+        .projects-container {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .project p {
+            margin-bottom: 15px;
+        }
+
+        .tech {
+            display: inline-block;
+            margin-top: 10px;
+            color: #38bdf8;
+            font-size: 14px;
+        }
+
+
+        /* ================= SKILLS ================= */
+
+        .skills {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .skill {
+            background: #38bdf8;
+            padding: 12px 22px;
+            color: #0f172a;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-5px);
+        }
+
+
+        /* ================= CONTACT ================= */
+
+        .contact {
+            text-align: center;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .contact p {
+            margin: 15px 0;
+            color: #cbd5e1;
+        }
+
+        .contact-links {
+            margin-top: 20px;
+        }
+
+        .contact-links a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #111827;
+            margin-top: 30px;
+            color: #94a3b8;
+        }
+
+
+        /* ================= MOBILE ================= */
+
+        @media (max-width: 900px) {
+
+            nav {
+                padding: 20px 5%;
+            }
+
+            nav a {
+                margin-left: 12px;
+                font-size: 14px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav div {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin-left: 0;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero p {
+                font-size: 15px;
+            }
+
+            section {
+                padding: 70px 7%;
+            }
+
+            .title {
+                font-size: 32px;
+            }
+
+            .experience-header {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+        }
+/* ================= BIG VISUAL ANIMATIONS ================= */
+
+/* Animated background */
+body {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 30%),
+        radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15), transparent 30%),
+        #0f172a;
+}
+
+/* HERO entrance */
+.hero .profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 50px rgba(56, 189, 248, 0.6);
+    margin-bottom: 25px;
+
+    animation: profileEnter 1s ease-out forwards,
+               floating 4s ease-in-out infinite 1s;
+}
+
+.hero h1 {
+    opacity: 0;
+    animation: heroText 1s ease-out 0.4s forwards;
+}
+
+.hero p {
+    opacity: 0;
+    animation: heroText 1s ease-out 0.8s forwards;
+}
+
+.hero .btn {
+    opacity: 0;
+    animation: heroText 1s ease-out 1.2s forwards;
+}
+
+/* Moving name gradient */
+.hero h1 span {
+    background: linear-gradient(
+        90deg,
+        #38bdf8,
+        #a78bfa,
+        #38bdf8
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientMove 3s linear infinite;
+}
+
+@keyframes profileEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.3) rotate(-15deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes heroText {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientMove {
+    to {
+        background-position: 200% center;
+    }
+}
+
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(80px) scale(0.97);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+
+/* Animated cards */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.08),
+        transparent
+    );
+
+    transition: 0.7s;
+}
+
+.card:hover::after {
+    left: 130%;
+}
+
+
+/* Better project animation */
+.project {
+    cursor: pointer;
+}
+
+.project:hover {
+    transform: translateY(-15px) scale(1.02);
+}
+
+
+/* Skill pulse */
+.skill {
+    animation: skillPulse 3s ease-in-out infinite;
+}
+
+.skill:nth-child(2n) {
+    animation-delay: 0.5s;
+}
+
+.skill:nth-child(3n) {
+    animation-delay: 1s;
+}
+
+@keyframes skillPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+    }
+}
+
+
+/* Navbar */
+nav {
+    backdrop-filter: blur(15px);
+    background: rgba(17, 24, 39, 0.85);
+    animation: navEnter 0.8s ease-out;
+}
+
+@keyframes navEnter {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Button animation */
+.btn {
+    animation: buttonPulse 2s infinite;
+}
+
+@keyframes buttonPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.5);
+    }
+
+    50% {
+        box-shadow: 0 0 0 15px rgba(56, 189, 248, 0);
+    }
+}
+/* ================= BIG VISUAL ANIMATIONS ================= */
+
+/* Animated background */
+body {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 30%),
+        radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15), transparent 30%),
+        #0f172a;
+}
+
+/* HERO entrance */
+.hero .profile-image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #38bdf8;
+    box-shadow: 0 0 50px rgba(56, 189, 248, 0.6);
+    margin-bottom: 25px;
+
+    animation: profileEnter 1s ease-out forwards,
+               floating 4s ease-in-out infinite 1s;
+}
+
+.hero h1 {
+    opacity: 0;
+    animation: heroText 1s ease-out 0.4s forwards;
+}
+
+.hero p {
+    opacity: 0;
+    animation: heroText 1s ease-out 0.8s forwards;
+}
+
+.hero .btn {
+    opacity: 0;
+    animation: heroText 1s ease-out 1.2s forwards;
+}
+
+/* Moving name gradient */
+.hero h1 span {
+    background: linear-gradient(
+        90deg,
+        #38bdf8,
+        #a78bfa,
+        #38bdf8
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientMove 3s linear infinite;
+}
+
+@keyframes profileEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.3) rotate(-15deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes heroText {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes gradientMove {
+    to {
+        background-position: 200% center;
+    }
+}
+
+
+/* Scroll reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(80px) scale(0.97);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+
+
+/* Animated cards */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 70%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.08),
+        transparent
+    );
+
+    transition: 0.7s;
+}
+
+.card:hover::after {
+    left: 130%;
+}
+
+
+/* Better project animation */
+.project {
+    cursor: pointer;
+}
+
+.project:hover {
+    transform: translateY(-15px) scale(1.02);
+}
+
+
+/* Skill pulse */
+.skill {
+    animation: skillPulse 3s ease-in-out infinite;
+}
+
+.skill:nth-child(2n) {
+    animation-delay: 0.5s;
+}
+
+.skill:nth-child(3n) {
+    animation-delay: 1s;
+}
+
+@keyframes skillPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+    }
+}
+
+
+/* ================= PREMIUM BACKGROUND ================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(56, 189, 248, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(56, 189, 248, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size: 45px 45px;
+
+    pointer-events: none;
+    z-index: -1;
+}
+/* ================= SCROLL REVEAL ================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(60px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <h2></h2>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+    <img 
+        src="profile.jpg" 
+        alt="Shreya Bhattacharya"
+        class="profile-image"
+    >
+
+    <h1>
+        Hello, I'm
+        <span>Shreya Bhattacharya</span>
+    </h1>
+
+    <p>
+      Software Engineer with 1+ year of professional experience developing backend and full-stack applications using Java, Spring Boot, Python,
+Django, React.js, REST APIs, SQL, and PostgreSQL. Experienced in API development, database optimization, real-time communication,
+production debugging, third-party integrations, and Agile software development. Strong foundation in Data Structures, OOP, DBMS, and
+scalable software engineering practices.
+    </p>
+
+    <a
+        href="https://drive.google.com/file/d/1UuxAlK3K0e2JS2OiGNxiozYxjZPso02N/view?usp=drivesdk"
+        target="_blank"
+        class="btn">
+
+        View Resume
+
+    </a>
+
+</section>
+
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+
+        <div class="card">
+
+            <h3>Who Am I?</h3>
+
+            <br>
+
+            <p>
+                I'm a Software Engineer passionate about backend development,
+                scalable systems, APIs, debugging, database optimization, and
+                solving real-world problems. I enjoy building reliable software
+                and working across both backend and frontend technologies.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <h3>Highlights</h3>
+
+            <br>
+
+            <p class="highlight-item">✔ 1+ Year Industry Experience</p>
+
+            <p class="highlight-item">✔ Java & Spring Boot</p>
+
+            <p class="highlight-item">✔ Python & Django</p>
+
+            <p class="highlight-item">✔ React.js Developer</p>
+
+            <p class="highlight-item">✔ REST API Development</p>
+
+            <p class="highlight-item">✔ PostgreSQL, SQL & MongoDB</p>
+
+            <p class="highlight-item">✔ Production Debugging & Support</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section id="experience">
+
+    <h2 class="title">Experience</h2>
+
+
+    <div class="experience-container">
+
+
+        <!-- PYRO -->
+
+        <div class="card experience-card">
+
+            <div class="experience-header">
+
+                <div>
+
+                    <h3>Software Developer</h3>
+
+                    <p class="company">
+                        <b>Pyro</b>
+                    </p>
+
+                </div>
+
+                <span class="date">
+                   Jun 2026 – Present
+                </span>
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Developing and maintaining backend applications using
+                    Python and Django.
+                </li>
+
+                <li>
+                    Building and improving REST APIs and backend services
+                    for production applications.
+                </li>
+
+                <li>
+                    Working with PostgreSQL and Supabase for database
+                    management and application data.
+                </li>
+
+                <li>
+                    Debugging production issues, analyzing logs, and
+                    identifying root causes to improve application reliability.
+                </li>
+
+                <li>
+                    Working on application performance, database queries,
+                    memory usage, and backend optimization.
+                </li>
+
+                <li>
+                    Contributing to both backend and frontend development
+                    and integrating application services.
+                </li>
+
+                <li>
+                    Working with Git, deployment workflows, and collaborative
+                    software development practices.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <!-- SMARTRECON -->
+
+        <div class="card experience-card">
+
+            <div class="experience-header">
+
+                <div>
+
+                    <h3>Associate System Analyst</h3>
+
+                    <p class="company">
+                        <b>SmartRecon</b>
+                    </p>
+
+                </div>
+
+                <span class="date">
+                    Jun 2025 – Jun 2026
+                </span>
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    Developed and maintained RESTful APIs using Java and
+                    Spring Boot for financial transaction processing and
+                    reconciliation workflows.
+                </li>
+
+                <li>
+                    Designed and optimized SQL queries to improve data
+                    retrieval efficiency and support high-volume transactions.
+                </li>
+
+                <li>
+                    Investigated and resolved production issues through
+                    debugging, log analysis, and root cause identification.
+                </li>
+
+                <li>
+                    Performed API validation and integration testing using
+                    Postman.
+                </li>
+
+                <li>
+                    Collaborated with QA and cross-functional teams to
+                    deliver reliable releases.
+                </li>
+
+                <li>
+                    Participated in Agile development, code reviews,
+                    defect tracking, and production support.
+                </li>
+
+            </ul>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+    <h2 class="title">Projects</h2>
+
+
+    <div class="projects-container">
+
+
+        <!-- FINANCE MANAGEMENT -->
+
+        <div class="card project">
+
+            <h3>Finance Management System</h3>
+
+            <p>
+                A backend application for managing financial records,
+                income, expenses, and account balances.
+            </p>
+
+            <span class="tech">
+                Java • Spring Boot • Hibernate • JPA • REST APIs
+            </span>
+
+        </div>
+
+
+
+        <!-- MOVIDA -->
+
+        <div class="card project">
+
+            <h3>Mov-ida</h3>
+
+            <p>
+                A full-stack movie review platform where users can manage
+                reviews and interact with movie-related content.
+            </p>
+
+            <span class="tech">
+                React.js • Spring Boot • MongoDB
+            </span>
+
+        </div>
+
+
+
+        <!-- GUARDIANSHIELD -->
+
+        <div class="card project">
+
+            <h3>GuardianShield</h3>
+
+            <p>
+                A safety monitoring platform designed to help elderly users
+                access safety-related information and services.
+            </p>
+
+            <span class="tech">
+                Spring Boot • SQL • MongoDB • REST APIs
+            </span>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills">
+
+    <h2 class="title">Technical Skills</h2>
+
+
+    <div class="skills">
+
+        <div class="skill">Java</div>
+
+        <div class="skill">Python</div>
+
+        <div class="skill">JavaScript</div>
+
+        <div class="skill">SQL</div>
+
+        <div class="skill">Spring Boot</div>
+
+        <div class="skill">Django</div>
+
+        <div class="skill">REST APIs</div>
+
+        <div class="skill">JPA / Hibernate</div>
+
+        <div class="skill">React.js</div>
+
+        <div class="skill">Angular</div>
+
+        <div class="skill">PostgreSQL</div>
+
+        <div class="skill">MySQL</div>
+
+        <div class="skill">MongoDB</div>
+
+        <div class="skill">Supabase</div>
+
+        <div class="skill">Git</div>
+
+        <div class="skill">Docker</div>
+
+        <div class="skill">Postman</div>
+
+        <div class="skill">Jenkins</div>
+
+        <div class="skill">AWS</div>
+
+        <div class="skill">Linux</div>
+
+    </div>
+
+</section>
+
+ <!-- ================= CERTIFICATIONS ================= -->
+
+<section id="certifications">
+
+    <h2 class="title">Certifications</h2>
+
+    <div class="certifications-container">
+
+        <div class="card certification-card">
+            <h3>Java Full Stack Development</h3>
+            <p>Issued by Wipro</p>
+        </div>
+
+        <div class="card certification-card">
+            <h3>React.js Development</h3>
+            <p>Issued by Udemy</p>
+        </div>
+
+        <div class="card certification-card">
+            <h3>AWS Cloud Services</h3>
+            <p>Issued by Udemy</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= EDUCATION ================= -->
+
+<section id="education">
+
+    <h2 class="title">Education</h2>
+
+    <div class="education-container">
+
+        <div class="card education-card">
+
+            <div class="education-header">
+
+                <div>
+                    <h3>B.Tech in Computer Science and Engineering</h3>
+
+                    <p class="college">
+                        Academy of Technology
+                    </p>
+                </div>
+
+                <span class="date">
+                    2021 – 2025
+                </span>
+
+            </div>
+
+            <div class="cgpa">
+                CGPA: <strong>8.87/10</strong>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section id="achievements">
+
+    <h2 class="title">Achievements</h2>
+
+    <div class="achievements-container">
+
+        <div class="card achievement-card">
+            <div class="achievement-icon">🧩</div>
+            <h3>300+ DSA Problems</h3>
+            <p>
+                Solved 300+ Data Structures and Algorithms problems across
+                different coding platforms.
+            </p>
+        </div>
+
+        <div class="card achievement-card">
+            <div class="achievement-icon">⭐</div>
+            <h3>5-Star HackerRank</h3>
+            <p>
+                Achieved a 5-Star rating in Problem Solving on HackerRank.
+            </p>
+        </div>
+
+        <div class="card achievement-card">
+            <div class="achievement-icon">🏆</div>
+            <h3>Rank 149</h3>
+            <p>
+                Achieved Rank 149 in the SIT ICOE Hackathon.
+            </p>
+        </div>
+
+        <div class="card achievement-card">
+            <div class="achievement-icon">🎯</div>
+            <h3>AIR 1857</h3>
+            <p>
+                Achieved All India Rank 1857 in the Coding Ninjas
+                Founders Invitation Challenge.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+
+    <div class="contact">
+
+        <p>
+            📧 shreyabhattacharya291001@gmail.com
+        </p>
+
+
+        <div class="contact-links">
+            <a href="https://github.com/sb109201">
+                GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/sbh29/">
+                LinkedIn
+            </a>
+            <a href="mailto:shreyabhattacharya291001@gmail.com">
+                Email
+            </a>
+
+        </div>
+       
+
+      
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+
+</footer>
+<script>
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    },
+    {
+      threshold: 0.15,
+    }
+  );
+
+  document.querySelectorAll(
+    ".card, .title, .skill"
+  ).forEach((element) => {
+    element.classList.add("hidden");
+    observer.observe(element);
+  });
+</script>
+<script>
+    const revealElements = document.querySelectorAll(
+        "section, .card, .skill"
+    );
+
+    revealElements.forEach((element) => {
+        element.classList.add("reveal");
+    });
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                }
+            });
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+    revealElements.forEach((element) => {
+        observer.observe(element);
+    });
+</script>
+<script>
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+
+    document.querySelectorAll(
+        "#about, #experience, #projects, #skills, #certifications, #education, #achievements, #contact"
+    ).forEach((section) => {
+
+        section.classList.add("reveal");
+        observer.observe(section);
+
+    });
+
+</script>
+<script>
+
+    window.addEventListener("load", () => {
+        window.scrollTo(0, 0);
+    });
+
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach((entry) => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.15
+        }
+    );
+
+
+    document.querySelectorAll(
+        "#about, #experience, #projects, #skills, #certifications, #education, #achievements, #contact"
+    ).forEach((section) => {
+
+        section.classList.add("reveal");
+        observer.observe(section);
+
+    });
+
+</script>
+</body>
+</html>
