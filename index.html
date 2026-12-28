@@ -2,1426 +2,1001 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Shreya Bhattacharya | Software Engineer</title>
+    <title>Shreya Bhattacharya | Backend Engineer (Python, Django, Java, Spring Boot)</title>
+    <meta name="description" content="Shreya Bhattacharya is a backend software engineer in Hyderabad, India with 1.6+ years building real-time systems, REST APIs and PostgreSQL-backed platforms with Python, Django, Java and Spring Boot on AWS.">
+    <meta name="author" content="Shreya Bhattacharya">
+    <link rel="canonical" href="https://sb109201.github.io/Updated_Portfolio/">
+    <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111213" media="(prefers-color-scheme: dark)">
 
-  
-    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"> -->
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Shreya Bhattacharya | Backend Engineer">
+    <meta property="og:description" content="Backend engineer building real-time systems, REST APIs and database-driven platforms with Python, Django, Java, Spring Boot, PostgreSQL, Redis and AWS.">
+    <meta property="og:url" content="https://sb109201.github.io/Updated_Portfolio/">
+    <meta property="og:image" content="https://sb109201.github.io/Updated_Portfolio/profile.jpg">
+    <meta property="og:image:alt" content="Portrait of Shreya Bhattacharya">
+    <meta name="twitter:card" content="summary">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shreya Bhattacharya",
+        "jobTitle": "Software Developer",
+        "worksFor": { "@type": "Organization", "name": "Pyro.ai" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Academy of Technology" },
+        "url": "https://sb109201.github.io/Updated_Portfolio/",
+        "image": "https://sb109201.github.io/Updated_Portfolio/profile.jpg",
+        "email": "mailto:shreyabhattacharya291001@gmail.com",
+        "sameAs": ["https://github.com/sb109201", "https://www.linkedin.com/in/sbh29/"],
+        "knowsAbout": ["Backend engineering", "Python", "Django", "Java", "Spring Boot", "PostgreSQL", "Redis", "WebSockets", "REST APIs", "AWS"]
+    }
+    </script>
+
+    <script>
+        (function () {
+            var d = document.documentElement;
+            d.classList.add("js");
+            try {
+                var t = localStorage.getItem("theme");
+                if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                d.setAttribute("data-theme", t);
+            } catch (e) {}
+        })();
+    </script>
+
     <link rel="stylesheet" href="styles.css">
-
-    <style>
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Poppins', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: #0f172a;
-            color: white;
-        }
-
-        /* ================= NAVBAR ================= */
-
-       nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 10%;
-
-    background: rgba(7, 17, 31, 0.75);
-    backdrop-filter: blur(18px);
-
-    border-bottom: 1px solid rgba(148, 163, 184, 0.16);
-
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-}
-
-        nav h2 {
-            color: #38bdf8;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-            transition: 0.3s;
-        }
-
-        nav a:hover {
-            color: #38bdf8;
-        }
-
-
-        /* ================= HERO ================= */
-
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-direction: column;
-            text-align: center;
-            padding: 20px;
-        }
-
-        .hero h1 {
-            font-size: 60px;
-            max-width: 1000px;
-        }
-
-        .hero h1 span {
-            color: #38bdf8;
-        }
-
-        .hero p {
-            max-width: 800px;
-            margin-top: 20px;
-            font-size: 17px;
-            line-height: 1.8;
-            color: #cbd5e1;
-        }
-
-
-        /* ================= BUTTON ================= */
-
-        .btn {
-            display: inline-block;
-            margin-top: 35px;
-            padding: 15px 35px;
-            background: #38bdf8;
-            color: #0f172a;
-            font-weight: bold;
-            border-radius: 30px;
-            text-decoration: none;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
-        }
-
-
-        /* ================= SECTIONS ================= */
-
-        section {
-            padding: 90px 10%;
-        }
-
-        .title {
-            text-align: center;
-            font-size: 40px;
-            margin-bottom: 50px;
-            color: #38bdf8;
-        }
-
-
-        /* ================= ABOUT ================= */
-
-        .about {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 30px;
-            border-radius: 15px;
-            transition: 0.4s;
-        }
-
-        .card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
-        }
-
-        .card h3 {
-            color: #38bdf8;
-            font-size: 22px;
-        }
-
-        .card p {
-            line-height: 1.8;
-            color: #cbd5e1;
-        }
-
-        .highlight-item {
-            margin: 10px 0;
-        }
-
-
-        /* ================= EXPERIENCE ================= */
-
-        .experience-container {
-            max-width: 900px;
-            margin: auto;
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
-        }
-
-        .experience-card {
-            border-left: 4px solid #38bdf8;
-        }
-
-        .experience-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 20px;
-        }
-
-        .experience-header h3 {
-            color: #38bdf8;
-            font-size: 23px;
-        }
-
-        .company {
-            font-size: 17px;
-            margin-top: 5px;
-        }
-
-        .date {
-            color: #94a3b8;
-            font-size: 14px;
-            white-space: nowrap;
-        }
-
-        .experience-card ul {
-            padding-left: 20px;
-            line-height: 2;
-            color: #cbd5e1;
-        }
-
-
-        /* ================= PROJECTS ================= */
-
-        .projects-container {
-            max-width: 1000px;
-            margin: auto;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 25px;
-        }
-
-        .project h3 {
-            color: #38bdf8;
-            margin-bottom: 15px;
-        }
-
-        .project p {
-            margin-bottom: 15px;
-        }
-
-        .tech {
-            display: inline-block;
-            margin-top: 10px;
-            color: #38bdf8;
-            font-size: 14px;
-        }
-
-
-        /* ================= SKILLS ================= */
-
-        .skills {
-            max-width: 1000px;
-            margin: auto;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            justify-content: center;
-        }
-
-        .skill {
-            background: #38bdf8;
-            padding: 12px 22px;
-            color: #0f172a;
-            font-weight: bold;
-            border-radius: 30px;
-            transition: 0.3s;
-        }
-
-        .skill:hover {
-            transform: translateY(-5px);
-        }
-
-
-        /* ================= CONTACT ================= */
-
-        .contact {
-            text-align: center;
-            max-width: 600px;
-            margin: auto;
-        }
-
-        .contact p {
-            margin: 15px 0;
-            color: #cbd5e1;
-        }
-
-        .contact-links {
-            margin-top: 20px;
-        }
-
-        .contact-links a {
-            color: #38bdf8;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-
-
-        /* ================= FOOTER ================= */
-
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #111827;
-            margin-top: 30px;
-            color: #94a3b8;
-        }
-
-
-        /* ================= MOBILE ================= */
-
-        @media (max-width: 900px) {
-
-            nav {
-                padding: 20px 5%;
-            }
-
-            nav a {
-                margin-left: 12px;
-                font-size: 14px;
-            }
-
-            .hero h1 {
-                font-size: 42px;
-            }
-
-            .about {
-                grid-template-columns: 1fr;
-            }
-
-            .projects-container {
-                grid-template-columns: 1fr;
-            }
-
-        }
-
-        @media (max-width: 600px) {
-
-            nav {
-                flex-direction: column;
-                gap: 15px;
-            }
-
-            nav div {
-                display: flex;
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 10px;
-            }
-
-            nav a {
-                margin-left: 0;
-            }
-
-            .hero h1 {
-                font-size: 34px;
-            }
-
-            .hero p {
-                font-size: 15px;
-            }
-
-            section {
-                padding: 70px 7%;
-            }
-
-            .title {
-                font-size: 32px;
-            }
-
-            .experience-header {
-                flex-direction: column;
-                gap: 8px;
-            }
-
-        }
-/* ================= BIG VISUAL ANIMATIONS ================= */
-
-/* Animated background */
-body {
-    background:
-        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 30%),
-        radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15), transparent 30%),
-        #0f172a;
-}
-
-/* HERO entrance */
-.hero .profile-image {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #38bdf8;
-    box-shadow: 0 0 50px rgba(56, 189, 248, 0.6);
-    margin-bottom: 25px;
-
-    animation: profileEnter 1s ease-out forwards,
-               floating 4s ease-in-out infinite 1s;
-}
-
-.hero h1 {
-    opacity: 0;
-    animation: heroText 1s ease-out 0.4s forwards;
-}
-
-.hero p {
-    opacity: 0;
-    animation: heroText 1s ease-out 0.8s forwards;
-}
-
-.hero .btn {
-    opacity: 0;
-    animation: heroText 1s ease-out 1.2s forwards;
-}
-
-/* Moving name gradient */
-.hero h1 span {
-    background: linear-gradient(
-        90deg,
-        #38bdf8,
-        #a78bfa,
-        #38bdf8
-    );
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    animation: gradientMove 3s linear infinite;
-}
-
-@keyframes profileEnter {
-    from {
-        opacity: 0;
-        transform: scale(0.3) rotate(-15deg);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1) rotate(0);
-    }
-}
-
-@keyframes floating {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-20px);
-    }
-}
-
-@keyframes heroText {
-    from {
-        opacity: 0;
-        transform: translateY(50px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes gradientMove {
-    to {
-        background-position: 200% center;
-    }
-}
-
-
-/* Scroll reveal */
-.reveal {
-    opacity: 0;
-    transform: translateY(80px) scale(0.97);
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-}
-
-
-/* Animated cards */
-.card {
-    position: relative;
-    overflow: hidden;
-}
-
-.card::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 70%;
-    height: 100%;
-
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, 0.08),
-        transparent
-    );
-
-    transition: 0.7s;
-}
-
-.card:hover::after {
-    left: 130%;
-}
-
-
-/* Better project animation */
-.project {
-    cursor: pointer;
-}
-
-.project:hover {
-    transform: translateY(-15px) scale(1.02);
-}
-
-
-/* Skill pulse */
-.skill {
-    animation: skillPulse 3s ease-in-out infinite;
-}
-
-.skill:nth-child(2n) {
-    animation-delay: 0.5s;
-}
-
-.skill:nth-child(3n) {
-    animation-delay: 1s;
-}
-
-@keyframes skillPulse {
-    0%, 100% {
-        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
-    }
-
-    50% {
-        box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
-    }
-}
-
-
-/* Navbar */
-nav {
-    backdrop-filter: blur(15px);
-    background: rgba(17, 24, 39, 0.85);
-    animation: navEnter 0.8s ease-out;
-}
-
-@keyframes navEnter {
-    from {
-        opacity: 0;
-        transform: translateY(-100%);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-
-/* Button animation */
-.btn {
-    animation: buttonPulse 2s infinite;
-}
-
-@keyframes buttonPulse {
-    0%, 100% {
-        box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.5);
-    }
-
-    50% {
-        box-shadow: 0 0 0 15px rgba(56, 189, 248, 0);
-    }
-}
-/* ================= BIG VISUAL ANIMATIONS ================= */
-
-/* Animated background */
-body {
-    background:
-        radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 30%),
-        radial-gradient(circle at 80% 70%, rgba(99, 102, 241, 0.15), transparent 30%),
-        #0f172a;
-}
-
-/* HERO entrance */
-.hero .profile-image {
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #38bdf8;
-    box-shadow: 0 0 50px rgba(56, 189, 248, 0.6);
-    margin-bottom: 25px;
-
-    animation: profileEnter 1s ease-out forwards,
-               floating 4s ease-in-out infinite 1s;
-}
-
-.hero h1 {
-    opacity: 0;
-    animation: heroText 1s ease-out 0.4s forwards;
-}
-
-.hero p {
-    opacity: 0;
-    animation: heroText 1s ease-out 0.8s forwards;
-}
-
-.hero .btn {
-    opacity: 0;
-    animation: heroText 1s ease-out 1.2s forwards;
-}
-
-/* Moving name gradient */
-.hero h1 span {
-    background: linear-gradient(
-        90deg,
-        #38bdf8,
-        #a78bfa,
-        #38bdf8
-    );
-    background-size: 200% auto;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    animation: gradientMove 3s linear infinite;
-}
-
-@keyframes profileEnter {
-    from {
-        opacity: 0;
-        transform: scale(0.3) rotate(-15deg);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1) rotate(0);
-    }
-}
-
-@keyframes floating {
-    0%, 100% {
-        transform: translateY(0);
-    }
-
-    50% {
-        transform: translateY(-20px);
-    }
-}
-
-@keyframes heroText {
-    from {
-        opacity: 0;
-        transform: translateY(50px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@keyframes gradientMove {
-    to {
-        background-position: 200% center;
-    }
-}
-
-
-/* Scroll reveal */
-.reveal {
-    opacity: 0;
-    transform: translateY(80px) scale(0.97);
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-}
-
-
-/* Animated cards */
-.card {
-    position: relative;
-    overflow: hidden;
-}
-
-.card::after {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 70%;
-    height: 100%;
-
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, 0.08),
-        transparent
-    );
-
-    transition: 0.7s;
-}
-
-.card:hover::after {
-    left: 130%;
-}
-
-
-/* Better project animation */
-.project {
-    cursor: pointer;
-}
-
-.project:hover {
-    transform: translateY(-15px) scale(1.02);
-}
-
-
-/* Skill pulse */
-.skill {
-    animation: skillPulse 3s ease-in-out infinite;
-}
-
-.skill:nth-child(2n) {
-    animation-delay: 0.5s;
-}
-
-.skill:nth-child(3n) {
-    animation-delay: 1s;
-}
-
-@keyframes skillPulse {
-    0%, 100% {
-        box-shadow: 0 0 0 rgba(56, 189, 248, 0);
-    }
-
-    50% {
-        box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
-    }
-}
-
-
-/* ================= PREMIUM BACKGROUND ================= */
-
-body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-
-    background-image:
-        linear-gradient(
-            rgba(56, 189, 248, 0.035) 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            90deg,
-            rgba(56, 189, 248, 0.035) 1px,
-            transparent 1px
-        );
-
-    background-size: 45px 45px;
-
-    pointer-events: none;
-    z-index: -1;
-}
-/* ================= SCROLL REVEAL ================= */
-
-.reveal {
-    opacity: 0;
-    transform: translateY(60px);
-
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s ease;
-}
-
-.reveal.active {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-
-    </style>
-
+    <script src="script.js" defer></script>
 </head>
-
 
 <body>
 
+<a class="skip-link" href="#overview">Skip to overview</a>
 
-<!-- ================= NAVBAR ================= -->
+<!-- ================= HEADER ================= -->
 
-<nav>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="#top" data-overview>Shreya<span>.</span>B</a>
 
-    <h2></h2>
+        <nav class="nav" id="site-nav" aria-label="Sections">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#engineering">Engineering</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+            <span class="nav-indicator" aria-hidden="true"></span>
+        </nav>
 
-    <div>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#certifications">Certifications</a>
-        <a href="#education">Education</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
+        <div class="header-actions">
+            <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            </button>
+            <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
     </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+</header>
 
-</nav>
 
-
+<main>
 
 <!-- ================= HERO ================= -->
 
-<section class="hero">
-    <img 
-        src="profile.jpg" 
-        alt="Shreya Bhattacharya"
-        class="profile-image"
-    >
-
-    <h1>
-        Hello, I'm
-        <span>Shreya Bhattacharya</span>
-    </h1>
-
-    <p>
-      Software Engineer with 1+ year of professional experience developing backend and full-stack applications using Java, Spring Boot, Python,
-Django, React.js, REST APIs, SQL, and PostgreSQL. Experienced in API development, database optimization, real-time communication,
-production debugging, third-party integrations, and Agile software development. Strong foundation in Data Structures, OOP, DBMS, and
-scalable software engineering practices.
-    </p>
-
-    <a
-        href="https://drive.google.com/file/d/1UuxAlK3K0e2JS2OiGNxiozYxjZPso02N/view?usp=drivesdk"
-        target="_blank"
-        class="btn">
-
-        View Resume
-
-    </a>
-
-</section>
-
-
-
-<!-- ================= ABOUT ================= -->
-
-<section id="about">
-
-    <h2 class="title">About Me</h2>
-
-    <div class="about">
-
-        <div class="card">
-
-            <h3>Who Am I?</h3>
-
-            <br>
-
-            <p>
-                I'm a Software Engineer passionate about backend development,
-                scalable systems, APIs, debugging, database optimization, and
-                solving real-world problems. I enjoy building reliable software
-                and working across both backend and frontend technologies.
-            </p>
-
-        </div>
-
-
-        <div class="card">
-
-            <h3>Highlights</h3>
-
-            <br>
-
-            <p class="highlight-item">✔ 1+ Year Industry Experience</p>
-
-            <p class="highlight-item">✔ Java & Spring Boot</p>
-
-            <p class="highlight-item">✔ Python & Django</p>
-
-            <p class="highlight-item">✔ React.js Developer</p>
-
-            <p class="highlight-item">✔ REST API Development</p>
-
-            <p class="highlight-item">✔ PostgreSQL, SQL & MongoDB</p>
-
-            <p class="highlight-item">✔ Production Debugging & Support</p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- ================= EXPERIENCE ================= -->
-
-<section id="experience">
-
-    <h2 class="title">Experience</h2>
-
-
-    <div class="experience-container">
-
-
-        <!-- PYRO -->
-
-        <div class="card experience-card">
-
-            <div class="experience-header">
-
-                <div>
-
-                    <h3>Software Developer</h3>
-
-                    <p class="company">
-                        <b>Pyro</b>
-                    </p>
-
+<section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-ambient" aria-hidden="true"></div>
+    <div class="wrap">
+        <div class="hero-grid">
+            <div>
+                <div class="hero-top">
+                    <span class="hero-name">Shreya Bhattacharya</span>
+                    <span class="status-pill"><span class="live-dot" aria-hidden="true"></span>Open to backend opportunities</span>
                 </div>
 
-                <span class="date">
-                   Jun 2026 – Present
-                </span>
+                <h1 id="hero-title">
+                    <span class="line"><span>Engineering <em>reliable</em> systems.</span></span>
+                    <span class="line"><span>Building what matters.</span></span>
+                </h1>
 
-            </div>
+                <p class="hero-sub">
+                    I'm Shreya, a software developer focused on backend engineering, scalable APIs, real-time
+                    applications and database-driven systems.
+                </p>
 
+                <ul class="hero-role" aria-label="At a glance">
+                    <li>Backend Engineer</li>
+                    <li>Python · Django</li>
+                    <li>Java · Spring Boot</li>
+                    <li>Hyderabad, India</li>
+                </ul>
 
-            <ul>
-
-                <li>
-                    Developing and maintaining backend applications using
-                    Python and Django.
-                </li>
-
-                <li>
-                    Building and improving REST APIs and backend services
-                    for production applications.
-                </li>
-
-                <li>
-                    Working with PostgreSQL and Supabase for database
-                    management and application data.
-                </li>
-
-                <li>
-                    Debugging production issues, analyzing logs, and
-                    identifying root causes to improve application reliability.
-                </li>
-
-                <li>
-                    Working on application performance, database queries,
-                    memory usage, and backend optimization.
-                </li>
-
-                <li>
-                    Contributing to both backend and frontend development
-                    and integrating application services.
-                </li>
-
-                <li>
-                    Working with Git, deployment workflows, and collaborative
-                    software development practices.
-                </li>
-
-            </ul>
-
-        </div>
-
-
-
-        <!-- SMARTRECON -->
-
-        <div class="card experience-card">
-
-            <div class="experience-header">
-
-                <div>
-
-                    <h3>Associate System Analyst</h3>
-
-                    <p class="company">
-                        <b>SmartRecon</b>
-                    </p>
-
+                <div class="hero-actions">
+                    <a class="btn btn-primary magnetic" href="#overview">View work <span class="arr arr-d" aria-hidden="true">↓</span></a>
+                    <a class="btn magnetic" href="https://drive.google.com/uc?export=download&amp;id=1-Bsmh-mNyafBIy4c-cueNoknMFwsHDsT" target="_blank" rel="noopener">Download resume <span class="arr arr-ne" aria-hidden="true">↗</span></a>
+                    <a class="btn btn-ghost" href="https://github.com/sb109201" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/sbh29/" target="_blank" rel="noopener">LinkedIn</a>
                 </div>
 
-                <span class="date">
-                    Jun 2025 – Jun 2026
-                </span>
-
+                <a class="scroll-cue" href="#overview"><span class="track" aria-hidden="true"></span>Explore</a>
             </div>
 
-
-            <ul>
-
-                <li>
-                    Developed and maintained RESTful APIs using Java and
-                    Spring Boot for financial transaction processing and
-                    reconciliation workflows.
-                </li>
-
-                <li>
-                    Designed and optimized SQL queries to improve data
-                    retrieval efficiency and support high-volume transactions.
-                </li>
-
-                <li>
-                    Investigated and resolved production issues through
-                    debugging, log analysis, and root cause identification.
-                </li>
-
-                <li>
-                    Performed API validation and integration testing using
-                    Postman.
-                </li>
-
-                <li>
-                    Collaborated with QA and cross-functional teams to
-                    deliver reliable releases.
-                </li>
-
-                <li>
-                    Participated in Agile development, code reviews,
-                    defect tracking, and production support.
-                </li>
-
-            </ul>
-
+            <div class="portrait-wrap">
+                <img class="portrait" src="profile.jpg" alt="Portrait of Shreya Bhattacharya" width="520" height="520" fetchpriority="high">
+            </div>
         </div>
-
-
     </div>
-
 </section>
 
 
+<!-- ================= OVERVIEW: six destinations ================= -->
 
-<!-- ================= PROJECTS ================= -->
-
-<section id="projects">
-
-    <h2 class="title">Projects</h2>
-
-
-    <div class="projects-container">
-
-
-        <!-- FINANCE MANAGEMENT -->
-
-        <div class="card project">
-
-            <h3>Finance Management System</h3>
-
-            <p>
-                A backend application for managing financial records,
-                income, expenses, and account balances.
-            </p>
-
-            <span class="tech">
-                Java • Spring Boot • Hibernate • JPA • REST APIs
-            </span>
-
+<section class="overview" id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+        <div class="overview-head">
+            <p class="eyebrow" id="overview-title">Explore my work</p>
+            <p>Everything important is here. Open any card for the full story.</p>
         </div>
 
+        <div class="bento">
 
-
-        <!-- MOVIDA -->
-
-        <div class="card project">
-
-            <h3>Mov-ida</h3>
-
-            <p>
-                A full-stack movie review platform where users can manage
-                reviews and interact with movie-related content.
-            </p>
-
-            <span class="tech">
-                React.js • Spring Boot • MongoDB
-            </span>
-
-        </div>
-
-
-
-        <!-- GUARDIANSHIELD -->
-
-        <div class="card project">
-
-            <h3>GuardianShield</h3>
-
-            <p>
-                A safety monitoring platform designed to help elderly users
-                access safety-related information and services.
-            </p>
-
-            <span class="tech">
-                Spring Boot • SQL • MongoDB • REST APIs
-            </span>
-
-        </div>
-
-
-    </div>
-
-</section>
-
-
-
-<!-- ================= SKILLS ================= -->
-
-<section id="skills">
-
-    <h2 class="title">Technical Skills</h2>
-
-
-    <div class="skills">
-
-        <div class="skill">Java</div>
-
-        <div class="skill">Python</div>
-
-        <div class="skill">JavaScript</div>
-
-        <div class="skill">SQL</div>
-
-        <div class="skill">Spring Boot</div>
-
-        <div class="skill">Django</div>
-
-        <div class="skill">REST APIs</div>
-
-        <div class="skill">JPA / Hibernate</div>
-
-        <div class="skill">React.js</div>
-
-        <div class="skill">Angular</div>
-
-        <div class="skill">PostgreSQL</div>
-
-        <div class="skill">MySQL</div>
-
-        <div class="skill">MongoDB</div>
-
-        <div class="skill">Supabase</div>
-
-        <div class="skill">Git</div>
-
-        <div class="skill">Docker</div>
-
-        <div class="skill">Postman</div>
-
-        <div class="skill">Jenkins</div>
-
-        <div class="skill">AWS</div>
-
-        <div class="skill">Linux</div>
-
-    </div>
-
-</section>
-
- <!-- ================= CERTIFICATIONS ================= -->
-
-<section id="certifications">
-
-    <h2 class="title">Certifications</h2>
-
-    <div class="certifications-container">
-
-        <div class="card certification-card">
-            <h3>Java Full Stack Development</h3>
-            <p>Issued by Wipro</p>
-        </div>
-
-        <div class="card certification-card">
-            <h3>React.js Development</h3>
-            <p>Issued by Udemy</p>
-        </div>
-
-        <div class="card certification-card">
-            <h3>AWS Cloud Services</h3>
-            <p>Issued by Udemy</p>
-        </div>
-
-    </div>
-
-</section>
-<!-- ================= EDUCATION ================= -->
-
-<section id="education">
-
-    <h2 class="title">Education</h2>
-
-    <div class="education-container">
-
-        <div class="card education-card">
-
-            <div class="education-header">
-
-                <div>
-                    <h3>B.Tech in Computer Science and Engineering</h3>
-
-                    <p class="college">
-                        Academy of Technology
-                    </p>
+            <!-- 01 ABOUT -->
+            <article class="tile tile-about">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">01</span>
+                        <h2>About</h2>
+                        <p class="tile-sub">How I build</p>
+                    </div>
+                    <a class="tile-open" href="#about" aria-label="Explore About">Explore <span class="arr" aria-hidden="true">↗</span></a>
                 </div>
+                <div class="tile-body">
+                    <p class="about-lede">Backend-focused developer who enjoys building APIs and real-time systems, and digging into hard database problems.</p>
+                    <ul class="fact-grid">
+                        <li><b data-count="1.6" data-decimals="1" data-suffix="+ yrs">1.6+ yrs</b><span>Professional experience</span></li>
+                        <li><b>Pyro.ai</b><span>Current: Software Developer</span></li>
+                        <li><b>Hyderabad</b><span>India</span></li>
+                        <li><b data-count="8.87" data-decimals="2">8.87</b><span>CGPA · B.Tech CSE</span></li>
+                        <li><b data-count="300" data-suffix="+">300+</b><span>DSA problems solved</span></li>
+                        <li><b>5-Star</b><span>HackerRank problem solving</span></li>
+                    </ul>
+                </div>
+            </article>
 
-                <span class="date">
-                    2021 – 2025
-                </span>
+            <!-- 02 EXPERIENCE -->
+            <article class="tile tile-experience">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">02</span>
+                        <h2>Experience</h2>
+                        <p class="tile-sub">Companies and ownership</p>
+                    </div>
+                    <a class="tile-open" href="#experience" aria-label="Explore Experience">Explore <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+                <ul class="xp-list above">
+                    <li class="xp" tabindex="0">
+                        <div class="xp-top"><b>Pyro.ai</b><span>Jun 2026 – Present</span></div>
+                        <p class="xp-role">Software Developer · <span class="badge">Current</span></p>
+                        <p class="xp-line">Building real-time backend systems with Django, Redis, PostgreSQL and AWS.</p>
+                        <div class="xp-more"><div>
+                            <ul>
+                                <li>Real-time sync with Django Channels, WebSockets and Redis</li>
+                                <li>JSONB tenant and role rules that filter WebSocket events</li>
+                                <li>Supabase-to-AWS migration and PostgreSQL query tuning</li>
+                            </ul>
+                            <ul class="tags"><li>Python</li><li>Django</li><li>Redis</li><li>PostgreSQL</li><li>AWS</li></ul>
+                        </div></div>
+                    </li>
+                    <li class="xp" tabindex="0">
+                        <div class="xp-top"><b>SmartRecon</b><span>Jun 2025 – Jun 2026</span></div>
+                        <p class="xp-role">Associate System Analyst</p>
+                        <p class="xp-line">Java Spring Boot APIs for financial reconciliation, SQL performance and load testing.</p>
+                        <div class="xp-more"><div>
+                            <ul>
+                                <li>Spring Boot REST APIs for financial reconciliation</li>
+                                <li>k6 load-test gate that fails above 100 ms</li>
+                                <li>Root-caused a client data mismatch with SQL</li>
+                            </ul>
+                            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>SQL</li><li>Grafana</li><li>k6</li></ul>
+                        </div></div>
+                    </li>
+                </ul>
+            </article>
 
-            </div>
+            <!-- 03 PROJECTS -->
+            <article class="tile tile-projects">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">03</span>
+                        <h2>Projects</h2>
+                        <p class="tile-sub">Things I've built, with architecture and trade-offs</p>
+                    </div>
+                    <a class="tile-open" href="#projects" aria-label="Explore Projects">Explore <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+                <ul class="proj-list above">
+                    <li class="proj">
+                        <span class="badge">Professional</span>
+                        <b><a href="#pyro" class="plain-link">Real-time multi-tenant backend</a></b>
+                        <p>Push updates over WebSockets, filtered per tenant and role.</p>
+                        <p class="contrib">Pyro.ai · real-time sync &amp; event filtering</p>
+                        <ul class="tags"><li>Channels</li><li>Redis</li><li>JSONB</li></ul>
+                    </li>
+                    <li class="proj">
+                        <span class="badge">Professional</span>
+                        <b><a href="#smartrecon" class="plain-link">Financial reconciliation backend</a></b>
+                        <p>Fast, correct reconciliation APIs with a load-test release gate.</p>
+                        <p class="contrib">SmartRecon · APIs, k6 gate, investigation</p>
+                        <ul class="tags"><li>Spring Boot</li><li>SQL</li><li>k6</li></ul>
+                    </li>
+                    <li class="proj">
+                        <span class="badge badge-warm">Hackathon</span>
+                        <b><a href="#nightshift" class="plain-link">Night Shift AI agent</a></b>
+                        <p>AI agents that fix safe SonarQube issues overnight.</p>
+                        <p class="contrib">WeMakeDevs Night Shift · agent workflow</p>
+                        <ul class="tags"><li>Omega</li><li>Tirion</li><li>SonarQube</li></ul>
+                    </li>
+                </ul>
+            </article>
 
-            <div class="cgpa">
-                CGPA: <strong>8.87/10</strong>
-            </div>
+            <!-- 04 ENGINEERING -->
+            <article class="tile tile-engineering">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">04</span>
+                        <h2>Engineering</h2>
+                        <p class="tile-sub">How I solve problems</p>
+                    </div>
+                    <a class="tile-open" href="#engineering" aria-label="Explore Engineering">Explore <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+                <ul class="lab-list above">
+                    <li><i>L1</i><div><b><a href="#lab-realtime" class="plain-link">Real-time communication</a></b><span>WebSockets, Channels, Redis groups</span></div></li>
+                    <li><i>L2</i><div><b><a href="#lab-database" class="plain-link">Database performance</a></b><span>Query plans, indexing, JSONB</span></div></li>
+                    <li><i>L3</i><div><b><a href="#lab-reliability" class="plain-link">Reliability &amp; debugging</a></b><span>Root cause, load gates, crash safety</span></div></li>
+                </ul>
+                <div class="mini-flow" aria-hidden="true">
+                    <span>Client</span><i></i><span>ASGI</span><i></i><span>Channels</span><i></i><span>Redis</span><i></i><span>Group</span>
+                </div>
+            </article>
+
+            <!-- 05 SKILLS -->
+            <article class="tile tile-skills">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">05</span>
+                        <h2>Skills</h2>
+                        <p class="tile-sub">My technical toolkit</p>
+                    </div>
+                    <a class="tile-open" href="#skills" aria-label="Explore Skills">Explore <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+                <div class="skill-qv">
+                    <div><h3>Languages</h3><ul class="tags"><li>Python</li><li>Java</li><li>SQL</li><li>TypeScript</li></ul></div>
+                    <div><h3>Backend</h3><ul class="tags"><li>Django</li><li>DRF</li><li>Spring Boot</li><li>WebSockets</li></ul></div>
+                    <div><h3>Data</h3><ul class="tags"><li>PostgreSQL</li><li>Redis</li><li>JSONB</li><li>Supabase</li></ul></div>
+                    <div><h3>Cloud &amp; quality</h3><ul class="tags"><li>AWS RDS/EC2</li><li>Grafana</li><li>k6</li><li>SonarQube</li></ul></div>
+                </div>
+            </article>
+
+            <!-- 06 CONTACT -->
+            <article class="tile tile-contact">
+                <div class="tile-head">
+                    <div>
+                        <span class="tile-num">06</span>
+                        <h2>Contact</h2>
+                        <p class="tile-sub">Let's work together</p>
+                    </div>
+                    <a class="tile-open" href="#contact" aria-label="Explore Contact">Explore <span class="arr" aria-hidden="true">↗</span></a>
+                </div>
+                <p class="contact-cta">Have an interesting engineering challenge? Let's talk.</p>
+                <ul class="contact-rows above">
+                    <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Engineering%20opportunity">Email <span>shreyabhattacharya291001@gmail.com</span></a></li>
+                    <li><a href="https://www.linkedin.com/in/sbh29/" target="_blank" rel="noopener">LinkedIn <span>in/sbh29</span></a></li>
+                    <li><a href="https://github.com/sb109201" target="_blank" rel="noopener">GitHub <span>sb109201</span></a></li>
+                </ul>
+                <div class="hero-actions above">
+                    <a class="btn btn-primary" href="mailto:shreyabhattacharya291001@gmail.com?subject=Engineering%20opportunity">Email me</a>
+                    <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1-Bsmh-mNyafBIy4c-cueNoknMFwsHDsT" target="_blank" rel="noopener">Resume <span class="arr arr-ne" aria-hidden="true">↗</span></a>
+                </div>
+            </article>
 
         </div>
-
     </div>
-
-</section>
-<!-- ================= ACHIEVEMENTS ================= -->
-
-<section id="achievements">
-
-    <h2 class="title">Achievements</h2>
-
-    <div class="achievements-container">
-
-        <div class="card achievement-card">
-            <div class="achievement-icon">🧩</div>
-            <h3>300+ DSA Problems</h3>
-            <p>
-                Solved 300+ Data Structures and Algorithms problems across
-                different coding platforms.
-            </p>
-        </div>
-
-        <div class="card achievement-card">
-            <div class="achievement-icon">⭐</div>
-            <h3>5-Star HackerRank</h3>
-            <p>
-                Achieved a 5-Star rating in Problem Solving on HackerRank.
-            </p>
-        </div>
-
-        <div class="card achievement-card">
-            <div class="achievement-icon">🏆</div>
-            <h3>Rank 149</h3>
-            <p>
-                Achieved Rank 149 in the SIT ICOE Hackathon.
-            </p>
-        </div>
-
-        <div class="card achievement-card">
-            <div class="achievement-icon">🎯</div>
-            <h3>AIR 1857</h3>
-            <p>
-                Achieved All India Rank 1857 in the Coding Ninjas
-                Founders Invitation Challenge.
-            </p>
-        </div>
-
-    </div>
-
 </section>
 
-<!-- ================= CONTACT ================= -->
-
-<section id="contact">
-
-    <h2 class="title">Contact Me</h2>
+</main>
 
 
-    <div class="contact">
+<!-- =========================================================
+     DETAIL CONTENT
+     Rendered as normal sections without JavaScript (and for
+     search engines). With JavaScript, each one opens in the
+     overlay below.
+     ========================================================= -->
 
-        <p>
-            📧 shreyabhattacharya291001@gmail.com
+<div class="detail-sources" id="detail-sources">
+
+
+<!-- ================= 01 ABOUT ================= -->
+
+<section class="detail" id="about" data-title="About" aria-labelledby="about-title">
+    <header class="detail-head">
+        <p class="eyebrow">01 · About</p>
+        <h2 id="about-title">Building systems beyond the interface.</h2>
+        <p class="lede">
+            My experience spans backend engineering, financial transaction processing, real-time communication,
+            databases and cloud infrastructure. Here's how I got here and what I care about.
         </p>
+    </header>
 
-
-        <div class="contact-links">
-            <a href="https://github.com/sb109201">
-                GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/sbh29/">
-                LinkedIn
-            </a>
-            <a href="mailto:shreyabhattacharya291001@gmail.com">
-                Email
-            </a>
-
+    <div class="block two-col">
+        <div>
+            <div class="block-title"><span class="eyebrow">Journey</span></div>
+            <ol class="journey">
+                <li>
+                    <span class="when">2021 – 2025</span>
+                    <b>B.Tech, Computer Science &amp; Engineering</b>
+                    <p>Academy of Technology, CGPA 8.87/10. Built a strong base in data structures, OOP and DBMS, and solved 300+ DSA problems along the way.</p>
+                </li>
+                <li>
+                    <span class="when">Jun 2025 – Jun 2026</span>
+                    <b>SmartRecon: financial backend systems</b>
+                    <p>Spring Boot APIs for reconciliation, SQL performance work, k6 load testing and data-consistency investigations.</p>
+                </li>
+                <li>
+                    <span class="when">Jun 2026 – Present</span>
+                    <b>Pyro.ai: real-time applications &amp; infrastructure</b>
+                    <p>Real-time sync with Django Channels and Redis, tenant and role-aware event filtering, and the Supabase-to-AWS migration.</p>
+                </li>
+                <li>
+                    <span class="when">Hackathon</span>
+                    <b>Night Shift: autonomous developer workflows</b>
+                    <p>An AI agent crew that fixes safe SonarQube issues overnight and leaves a morning report.</p>
+                </li>
+            </ol>
         </div>
-       
 
-      
+        <div>
+            <div class="block-title"><span class="eyebrow">Problems I enjoy</span></div>
+            <div class="prose">
+                <p><strong>Getting data to the right place, fast.</strong> Real-time features where the hard part isn't the socket but deciding who should receive what.</p>
+                <p><strong>Making slow things fast.</strong> Reading metrics, finding the query that actually costs the CPU, and fixing it with the right index or a better query.</p>
+                <p><strong>Finding out why numbers don't match.</strong> Record-level investigations where the obvious suspect turns out to be innocent.</p>
+            </div>
 
+            <div class="block-title" style="margin-top:28px"><span class="eyebrow">Engineering philosophy</span></div>
+            <div class="prose">
+                <p>Measure before optimizing. Make performance a pass/fail check rather than a judgement call. Design for failure before adding features. Write things down so the next person, often me, can pick them up without a meeting.</p>
+            </div>
+        </div>
     </div>
 
+    <div class="block">
+        <div class="block-title"><span class="eyebrow">What I work with</span></div>
+        <div class="three-col">
+            <div class="panel"><h4>Backend</h4><p>Python, Django, Django REST Framework, Django Channels, Java, Spring Boot, REST APIs, WebSockets.</p></div>
+            <div class="panel"><h4>Data &amp; infrastructure</h4><p>PostgreSQL (JSONB, indexing), Redis, Supabase, AWS RDS and EC2, Linux, Render, Docker.</p></div>
+            <div class="panel"><h4>Quality &amp; observability</h4><p>Grafana, k6 load testing, Postman, SonarQube, Git, Maven, root cause analysis.</p></div>
+        </div>
+    </div>
+
+    <div class="block two-col">
+        <div>
+            <div class="block-title"><span class="eyebrow">What I'm looking for next</span></div>
+            <div class="prose">
+                <p>Backend and software engineering roles where I can keep working on real-time systems, APIs, databases and production reliability, in India, remotely, or with international teams.</p>
+            </div>
+        </div>
+        <div>
+            <div class="block-title"><span class="eyebrow">Credentials</span></div>
+            <div class="panel">
+                <ul>
+                    <li>Java Full Stack Development, Wipro</li>
+                    <li>React.js Development, Udemy</li>
+                    <li>AWS Cloud Services, Udemy</li>
+                    <li>5-Star Problem Solving, HackerRank · Rank 149, SIT ICOE Hackathon</li>
+                    <li>Secured $1,000 in AWS startup credits</li>
+                </ul>
+            </div>
+        </div>
+    </div>
 </section>
 
 
+<!-- ================= 02 EXPERIENCE ================= -->
 
-<!-- ================= FOOTER ================= -->
+<section class="detail" id="experience" data-title="Experience" aria-labelledby="experience-title">
+    <header class="detail-head">
+        <p class="eyebrow">02 · Experience</p>
+        <h2 id="experience-title">Companies and ownership.</h2>
+        <p class="lede">Two roles, both focused on backend services, databases and reliability. Each says clearly what I built and what I contributed to.</p>
+    </header>
 
-<footer>
+    <ol class="career block">
+
+        <li class="job">
+            <div class="job-top">
+                <div>
+                    <h3>Software Developer</h3>
+                    <p class="company">Pyro.ai</p>
+                </div>
+                <div class="period">Jun 2026 – Present<br><span class="badge">Current</span></div>
+            </div>
+
+            <ul class="tags">
+                <li>Python</li><li>Django</li><li>Django REST Framework</li><li>Django Channels</li><li>WebSockets</li><li>Redis</li><li>PostgreSQL / JSONB</li><li>Supabase</li><li>AWS RDS &amp; EC2</li>
+            </ul>
+
+            <ul class="bullets">
+                <li>Implemented real-time data synchronization using Django Channels, WebSockets and Redis, enabling instant server-to-client updates while reducing unnecessary polling and database load.</li>
+                <li>Optimized WebSocket event broadcasting with configurable JSONB-based tenant and role-level controls in PostgreSQL, enabling condition-based event filtering and reducing redundant broadcasts.</li>
+                <li>Contributed to the Supabase-to-AWS infrastructure migration, and improved PostgreSQL performance by analysing CPU-intensive queries, identifying bottlenecks and adding indexes and query-level optimizations.</li>
+            </ul>
+
+            <details class="expand">
+                <summary>Technical details: challenges, decisions, lessons</summary>
+                <div class="expand-body kv">
+                    <div>
+                        <p class="label">Systems I worked on</p>
+                        <ul>
+                            <li>The real-time sync layer (implemented)</li>
+                            <li>Event-filtering controls for broadcasts (implemented)</li>
+                            <li>The Supabase-to-AWS migration (contributed)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Challenges</p>
+                        <ul>
+                            <li>On a multi-tenant platform, pushing every event to every client just swaps wasted requests for wasted broadcasts.</li>
+                            <li>CPU-heavy queries had to be found and fixed during the migration.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Decisions</p>
+                        <ul>
+                            <li>Django Channels, to keep real-time code in the same codebase as the REST API.</li>
+                            <li>Filtering rules stored as JSONB, so each tenant can differ without a schema change.</li>
+                            <li>Indexes added only after the queries were analysed.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Lessons</p>
+                        <ul>
+                            <li>Real-time is only useful when the right event reaches the right user.</li>
+                            <li>Keep rules as data when they vary by customer.</li>
+                        </ul>
+                    </div>
+                    <div class="full"><a class="btn" href="#pyro">Read the full project case study <span class="arr arr-r" aria-hidden="true">→</span></a></div>
+                </div>
+            </details>
+        </li>
+
+        <li class="job">
+            <div class="job-top">
+                <div>
+                    <h3>Associate System Analyst</h3>
+                    <p class="company">SmartRecon</p>
+                </div>
+                <div class="period">Jun 2025 – Jun 2026<br><span class="badge badge-neutral">1 year</span></div>
+            </div>
+
+            <ul class="tags">
+                <li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>SQL</li><li>Grafana</li><li>k6</li><li>AWS</li><li>Maven</li><li>Postman</li><li>SonarQube</li><li>Linux</li>
+            </ul>
+
+            <ul class="bullets">
+                <li>Developed Java Spring Boot REST APIs for financial reconciliation workflows, integrated ScrapingBee for shipment-tracking data extraction, and optimized slow SQL queries using Grafana metrics.</li>
+                <li>Created a dedicated pre-production branch and automated k6 load testing to simulate traffic, enforce response-time thresholds (failing tests when query execution exceeded 100 ms) and evaluate performance under load.</li>
+                <li>Investigated client database mismatches through SQL and root cause analysis, identifying deleted test data still appearing in analytics updates; supported AWS database backup and restore testing.</li>
+            </ul>
+
+            <details class="expand">
+                <summary>Technical details: challenges, decisions, lessons</summary>
+                <div class="expand-body kv">
+                    <div>
+                        <p class="label">Systems I worked on</p>
+                        <ul>
+                            <li>Reconciliation REST APIs (built)</li>
+                            <li>ScrapingBee shipment-tracking integration (built)</li>
+                            <li>Pre-production load-test pipeline with k6 (set up)</li>
+                            <li>AWS backup and restore testing (supported)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Challenges</p>
+                        <ul>
+                            <li>Catching performance regressions before clients notice them.</li>
+                            <li>Explaining, with evidence, why a client's analytics didn't match their data.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Decisions</p>
+                        <ul>
+                            <li>A hard 100 ms threshold that fails the test, rather than a soft warning.</li>
+                            <li>Comparing individual records instead of totals during the investigation.</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="label">Lessons</p>
+                        <ul>
+                            <li>Make performance a pass/fail check.</li>
+                            <li>Deletes have to reach every downstream copy of the data.</li>
+                        </ul>
+                    </div>
+                    <div class="full"><a class="btn" href="#smartrecon">Read the full project case study <span class="arr arr-r" aria-hidden="true">→</span></a></div>
+                </div>
+            </details>
+        </li>
+
+    </ol>
+</section>
 
 
+<!-- ================= 03 PROJECTS ================= -->
+
+<section class="detail" id="projects" data-title="Projects" aria-labelledby="projects-title">
+    <header class="detail-head">
+        <p class="eyebrow">03 · Projects</p>
+        <h2 id="projects-title">Things I've built.</h2>
+        <p class="lede">
+            Three featured case studies, labelled as professional or hackathon work. Company systems are
+            described at the architecture level only, with no internal code or data and no invented metrics.
+        </p>
+    </header>
+
+    <nav class="proj-picker block" aria-label="Featured projects">
+        <a href="#pyro"><span class="badge">Professional</span><b>Real-time multi-tenant backend</b><span>Pyro.ai</span></a>
+        <a href="#smartrecon"><span class="badge">Professional</span><b>Financial reconciliation backend</b><span>SmartRecon</span></a>
+        <a href="#nightshift"><span class="badge badge-warm">Hackathon</span><b>Night Shift AI agent</b><span>WeMakeDevs Night Shift</span></a>
+    </nav>
+
+
+    <!-- PYRO -->
+    <article class="case" id="pyro" aria-labelledby="pyro-title">
+        <div class="case-head"><span class="case-num">Project 01</span><span class="badge">Professional · Pyro.ai</span></div>
+        <h3 id="pyro-title">Real-time, multi-tenant event delivery</h3>
+        <p class="case-summary">Replacing polling with WebSocket push on a multi-tenant platform, then making sure each event reaches only the tenants and roles that should see it.</p>
+        <p class="case-meta"><span><b>My contribution:</b> implemented real-time sync and event filtering; contributed to the AWS migration</span></p>
+
+        <figure class="diagram">
+            <figcaption>System design: implemented event path</figcaption>
+            <ol class="flow">
+                <li><span class="node">Client<small>browser</small></span></li>
+                <li><span class="node">Authenticated connection<small>user · tenant · role</small></span></li>
+                <li><span class="node">Django (ASGI)<small>Channels consumer</small></span></li>
+                <li><span class="node key">JSONB rules<small>tenant &amp; role filters</small></span></li>
+                <li><span class="node">Redis channel layer<small>tenant / role groups</small></span></li>
+                <li><span class="node">Subscribed clients<small>live update</small></span></li>
+            </ol>
+        </figure>
+
+        <div class="kv">
+            <div><p class="label">1 · Problem</p><p>Clients polled for changes, which added database load and delayed updates. Pushing every event to every client would only swap wasted requests for wasted broadcasts.</p></div>
+            <div><p class="label">2 · Technical requirements</p><ul><li>Strict tenant isolation</li><li>Different roles receive different events</li><li>Per-tenant rules that change without deploys</li><li>Less database load, not more</li></ul></div>
+            <div><p class="label">3 · Technology decisions</p><ul><li><b>Django Channels</b>: same codebase, models and auth as the REST API</li><li><b>Redis channel layer</b>: shared groups across ASGI workers</li><li><b>PostgreSQL JSONB</b>: flexible per-tenant rules without schema churn</li></ul></div>
+            <div><p class="label">4 · Implementation</p><p>On connect, the consumer identifies the user, tenant and role and joins the matching groups. Server-side changes are checked against the JSONB rules and published to groups, not to individual sockets. Disconnects leave their groups.</p></div>
+            <div><p class="label">5 · Challenges</p><ul><li>Group design that's fine-grained enough to target events without heavy bookkeeping</li><li>CPU-intensive queries surfaced during the migration</li></ul></div>
+            <div><p class="label">6 · Trade-offs</p><ul><li>A rule lookup per event, in exchange for far fewer wasted messages</li><li>JSONB flexibility in exchange for validating rule shapes in code</li></ul></div>
+            <div class="full"><p class="label">7 · Results &amp; learnings</p><p>Instant server-to-client updates, less polling and database load, and fewer redundant broadcasts. Query bottlenecks were addressed with indexes and query-level optimizations. I don't have published metrics for this work, so there are no numbers here.</p></div>
+        </div>
+
+        <div class="note-box"><b>Proposed next, not yet implemented:</b> measure published vs. delivered events per tenant; load-test WebSocket fan-out with k6; reconnect with backoff and replay of missed events.</div>
+    </article>
+
+
+    <!-- SMARTRECON -->
+    <article class="case" id="smartrecon" aria-labelledby="sr-title">
+        <div class="case-head"><span class="case-num">Project 02</span><span class="badge">Professional · SmartRecon</span></div>
+        <h3 id="sr-title">Keeping financial reconciliation fast and correct</h3>
+        <p class="case-summary">Spring Boot APIs for reconciliation workflows, a load-testing gate before release, and a record-level investigation into why a client's analytics didn't match their data.</p>
+        <p class="case-meta"><span><b>My contribution:</b> built the APIs and the ScrapingBee integration, set up the k6 gate, investigated the mismatch</span></p>
+
+        <figure class="diagram">
+            <figcaption>System design: API, monitoring and release gate</figcaption>
+            <ol class="flow">
+                <li><span class="node">Reconciliation workflows<small>clients &amp; analytics</small></span></li>
+                <li><span class="node">Spring Boot REST APIs<small>Java</small></span></li>
+                <li><span class="node">SQL database<small>transactions</small></span></li>
+                <li><span class="node">Grafana<small>query &amp; API metrics</small></span></li>
+                <li><span class="node key">Pre-prod + k6<small>fail if &gt; 100 ms</small></span></li>
+                <li><span class="node">Release</span></li>
+            </ol>
+        </figure>
+
+        <div class="kv">
+            <div><p class="label">1 · Problem</p><p>Reconciliation depends on fast, correct data. Slow queries hurt every workflow, and a client reported analytics that didn't match their own database.</p></div>
+            <div><p class="label">2 · Technical requirements</p><ul><li>Financial data has to be exactly right</li><li>Regressions caught before production</li><li>Evidence-backed answers for clients</li></ul></div>
+            <div><p class="label">3 · Technology decisions</p><ul><li><b>Grafana metrics</b> to choose which queries to optimize</li><li><b>k6 thresholds</b> on a dedicated pre-production branch</li><li><b>ScrapingBee</b> to pull shipment-tracking data from tracking URLs</li></ul></div>
+            <div><p class="label">4 · Implementation</p><p>REST APIs in Spring Boot, the shipment-tracking integration, slow-query optimization, automated k6 runs that fail above 100 ms, and support for AWS backup and restore testing.</p></div>
+            <div><p class="label">5 · The investigation</p><p>I compared source tables with the analytics output record by record in SQL. The extra rows were test records deleted from the source but still included when analytics updated.</p></div>
+            <div><p class="label">6 · Trade-offs</p><ul><li>A strict threshold can fail on noisy runs, but it catches real regressions</li><li>A separate pre-prod branch adds a merge step, but allows safe load testing</li></ul></div>
+            <div class="full"><p class="label">7 · Results &amp; learnings</p><p>Slow queries were found and optimized, releases had to pass a 100 ms response-time gate, and the mismatch was traced to its root cause. Compare individual records when systems disagree, and make deletes flow downstream.</p></div>
+        </div>
+    </article>
+
+
+    <!-- NIGHT SHIFT -->
+    <article class="case" id="nightshift" aria-labelledby="ns-title">
+        <div class="case-head"><span class="case-num">Project 03</span><span class="badge badge-warm">Hackathon · WeMakeDevs Night Shift</span></div>
+        <h3 id="ns-title">Night Shift: an AI agent crew for tech debt</h3>
+        <p class="case-summary">Two agents work through SonarQube issues unattended, apply only safe fixes, and leave a morning report. Built for the WeMakeDevs Night Shift hackathon (Sonar and Future AGI).</p>
+        <p class="case-meta"><span><b>My contribution:</b> the agent workflow, the recovery logic and the reporting</span></p>
+
+        <figure class="diagram">
+            <figcaption>System design: one Omega workflow, checkpointed after every step</figcaption>
+            <ol class="flow">
+                <li><span class="node">Scanner agent<small>SonarQube issues</small></span></li>
+                <li><span class="node">Planner<small>safe-to-fix filter</small></span></li>
+                <li><span class="node">Fixer agent<small>Tirion, headless</small></span></li>
+                <li><span class="node key">Quality gate<small>SonarQube re-scan</small></span></li>
+                <li><span class="node">Morning report<small>dashboard · digest · alerts</small></span></li>
+            </ol>
+        </figure>
+
+        <div class="kv">
+            <div><p class="label">1 · Problem</p><p>Static-analysis issues pile up faster than teams fix them. An unattended agent can help, but only if it never ships an unverified change and survives crashes during a six-hour run.</p></div>
+            <div><p class="label">2 · Technical requirements</p><ul><li>Every failure recorded, never hidden</li><li>No unverified change marked ready</li><li>Resume after a crash without redoing work</li></ul></div>
+            <div><p class="label">3 · Technology decisions</p><ul><li><b>Omega</b> (Future AGI) to run the workflow and its memory</li><li><b>Tirion</b> (Sonar) as the coding agent</li><li><b>GitHub Actions</b>, triggered by cron-job.org, for scheduled runs</li></ul></div>
+            <div><p class="label">4 · Implementation</p><p>The workflow runs <code>scan → plan → fix → report</code>, with a checkpoint after every step. Fixes are marked merge-ready only when Tirion exited cleanly, the file changed, the gate is OK and the issue is closed.</p></div>
+            <div><p class="label">5 · Challenges</p><ul><li>Write-then-rename saves, so a kill mid-write keeps the last good state</li><li>A supervisor that restarts a crashed shift from saved memory</li><li>Automated SIGTERM and SIGKILL recovery tests</li></ul></div>
+            <div><p class="label">6 · Trade-offs</p><ul><li>Conservative fix selection leaves more for humans, but keeps automation trustworthy</li><li>Dry run by default; nothing is auto-merged</li></ul></div>
+            <div class="full"><p class="label">7 · Results &amp; learnings</p><p>A working scheduled pipeline with automated crash-recovery tests, coverage reported to SonarQube Cloud, and morning reports that list problems first. With autonomous agents, the guardrails are the product.</p></div>
+        </div>
+
+        <div class="case-links">
+            <a class="btn" href="https://github.com/sb109201/NIGHTSHIFT_AI_AGENT_SONARQUBE" target="_blank" rel="noopener">Code &amp; README <span class="arr arr-ne" aria-hidden="true">↗</span></a>
+        </div>
+    </article>
+
+
+    <div class="block">
+        <div class="block-title"><span class="eyebrow">Independent projects</span></div>
+        <div class="three-col">
+            <div class="panel">
+                <span class="badge badge-neutral">Personal</span>
+                <h4 style="margin-top:10px">FlowQ</h4>
+                <p>Real-time doctor queue platform: one broadcast group per queue, positions calculated from ticket order, and a database uniqueness rule against duplicate tickets.</p>
+                <ul class="tags" style="margin-top:10px"><li>Django</li><li>Channels</li><li>Redis</li><li>Next.js</li></ul>
+            </div>
+            <div class="panel">
+                <span class="badge badge-neutral">Personal</span>
+                <h4 style="margin-top:10px">INSURARM</h4>
+                <p>Insurance broker CRM from lead to issued policy, with six roles each limited to their own book, team or organisation.</p>
+                <ul class="tags" style="margin-top:10px"><li>React</li><li>TypeScript</li><li>Fastify</li><li>Prisma</li></ul>
+                <p style="margin-top:10px"><a href="https://github.com/sb109201/INSURARM" target="_blank" rel="noopener">GitHub ↗</a></p>
+            </div>
+            <div class="panel">
+                <span class="badge badge-neutral">Learning</span>
+                <h4 style="margin-top:10px">Finance Management System</h4>
+                <p>Spring Boot finance tracker with CRUD REST APIs, validation and a balance dashboard.</p>
+                <ul class="tags" style="margin-top:10px"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>H2</li></ul>
+                <p style="margin-top:10px"><a href="https://github.com/sb109201" target="_blank" rel="noopener">GitHub profile ↗</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= 04 ENGINEERING LAB ================= -->
+
+<section class="detail" id="engineering" data-title="Engineering" aria-labelledby="engineering-title">
+    <header class="detail-head">
+        <p class="eyebrow">04 · Engineering lab</p>
+        <h2 id="engineering-title">How I solve problems.</h2>
+        <p class="lede">
+            Three technical explorations drawn from my work. Code samples are simplified illustrations of the
+            patterns involved, not company source code. Where something is a proposal, it says so.
+        </p>
+    </header>
+
+    <!-- L1 -->
+    <article class="lab" id="lab-realtime" aria-labelledby="lab1-title">
+        <p class="eyebrow">L1 · Real-time communication</p>
+        <h3 id="lab1-title">Delivering events to the right users over WebSockets</h3>
+
+        <figure class="diagram">
+            <figcaption>Request path</figcaption>
+            <ol class="flow">
+                <li><span class="node">Client</span></li>
+                <li><span class="node">Authentication<small>who · which tenant · role</small></span></li>
+                <li><span class="node">ASGI</span></li>
+                <li><span class="node">Django Channels</span></li>
+                <li><span class="node">Redis</span></li>
+                <li><span class="node key">Group broadcast</span></li>
+                <li><span class="node">Client</span></li>
+            </ol>
+        </figure>
+
+        <div class="kv">
+            <div><p class="label">Problem</p><p>Users need to see server-side changes immediately, and only the changes meant for them.</p></div>
+            <div><p class="label">Why polling falls short</p><p>Every client keeps asking even when nothing has changed. That adds database load and still delivers updates late.</p></div>
+            <div><p class="label">Alternatives to weigh</p><ul><li><b>Polling</b>: simple, but wasteful and laggy</li><li><b>Server-Sent Events</b>: one-way and lighter, a good fit when clients never send messages</li><li><b>WebSockets</b>: two-way and lowest latency, but connections are stateful</li></ul></div>
+            <div><p class="label">Decision &amp; trade-off</p><p>WebSockets through Django Channels with a Redis channel layer, plus tenant and role groups. The cost is managing connection state and group membership; the gain is targeted, instant delivery.</p></div>
+        </div>
+
+        <div class="code" role="region" aria-label="Illustrative code: Channels consumer joining tenant and role groups">
+            <div class="code-bar"><i></i><i></i><i></i><span>consumers.py · illustrative</span></div>
+<pre><span class="k">class</span> <span class="f">EventsConsumer</span>(AsyncJsonWebsocketConsumer):
+    <span class="k">async def</span> <span class="f">connect</span>(self):
+        user = self.scope[<span class="s">"user"</span>]
+        <span class="k">if not</span> user.is_authenticated:
+            <span class="k">await</span> self.close()          <span class="c"># never join a group anonymously</span>
+            <span class="k">return</span>
+        <span class="c"># membership comes from server-side data, never from the client</span>
+        self.event_groups = [
+            <span class="s">f"tenant.</span>{user.tenant_id}<span class="s">"</span>,
+            <span class="s">f"tenant.</span>{user.tenant_id}<span class="s">.role.</span>{user.role}<span class="s">"</span>,
+        ]
+        <span class="k">for</span> group <span class="k">in</span> self.event_groups:
+            <span class="k">await</span> self.channel_layer.group_add(group, self.channel_name)
+        <span class="k">await</span> self.accept()</pre>
+        </div>
+        <p class="code-note">A simplified illustration of the pattern, not Pyro.ai source code.</p>
+    </article>
+
+    <!-- L2 -->
+    <article class="lab" id="lab-database" aria-labelledby="lab2-title">
+        <p class="eyebrow">L2 · Database performance</p>
+        <h3 id="lab2-title">Finding the query that actually costs the CPU</h3>
+
+        <figure class="diagram">
+            <figcaption>Workflow</figcaption>
+            <ol class="flow">
+                <li><span class="node">Metrics<small>Grafana / CPU</small></span></li>
+                <li><span class="node">Slow query</span></li>
+                <li><span class="node key">EXPLAIN ANALYZE</span></li>
+                <li><span class="node">Index investigation</span></li>
+                <li><span class="node">Query optimization</span></li>
+                <li><span class="node">Validate<small>plan + load test</small></span></li>
+            </ol>
+        </figure>
+
+        <div class="kv">
+            <div><p class="label">Problem</p><p>High database CPU, at Pyro.ai during the AWS migration and at SmartRecon on reconciliation queries.</p></div>
+            <div><p class="label">Why guessing falls short</p><p>Adding indexes blindly slows down writes and often misses the real cost. The query plan shows where the time actually goes.</p></div>
+            <div><p class="label">What I did</p><p>Used metrics to find the expensive queries, analysed them, then added indexes and query-level optimizations, including for JSONB queries.</p></div>
+            <div><p class="label">Trade-offs</p><ul><li>Every index speeds up reads but costs writes and storage</li><li>JSONB is flexible, but needs the right index type for its access pattern</li></ul></div>
+        </div>
+
+        <div class="code" role="region" aria-label="Illustrative SQL: inspecting a plan and indexing JSONB">
+            <div class="code-bar"><i></i><i></i><i></i><span>investigate.sql · illustrative</span></div>
+<pre><span class="c">-- 1. See where the time goes</span>
+<span class="k">EXPLAIN</span> (<span class="k">ANALYZE</span>, <span class="k">BUFFERS</span>)
+<span class="k">SELECT</span> id, payload
+<span class="k">FROM</span>   events
+<span class="k">WHERE</span>  tenant_id = <span class="s">$1</span>
+  <span class="k">AND</span>  rules @> <span class="s">'{"role": "manager"}'</span>;
+
+<span class="c">-- 2. Index for the access pattern, without blocking writes</span>
+<span class="k">CREATE INDEX CONCURRENTLY</span> idx_events_rules
+    <span class="k">ON</span> events <span class="k">USING</span> GIN (rules jsonb_path_ops);
+
+<span class="c">-- 3. Re-run EXPLAIN and confirm the plan changed</span></pre>
+        </div>
+        <p class="code-note">Illustrative table and column names; it shows the method, not a production schema.</p>
+    </article>
+
+    <!-- L3 -->
+    <article class="lab" id="lab-reliability" aria-labelledby="lab3-title">
+        <p class="eyebrow">L3 · Reliability &amp; debugging</p>
+        <h3 id="lab3-title">Root causes, release gates and crash-safe jobs</h3>
+
+        <div class="kv">
+            <div>
+                <p class="label">The deleted test data that kept coming back</p>
+                <p>A client's analytics didn't match their database. The dashboard query was correct. Comparing record by record showed deleted test rows still flowing into analytics updates. Lesson: compare records, not totals, and make deletes reach every copy.</p>
+            </div>
+            <div>
+                <p class="label">Performance as a gate</p>
+                <p>At SmartRecon, a pre-production branch ran automated k6 load tests that failed when query execution exceeded 100 ms. That turned "is it fast enough?" into a pass/fail check before release.</p>
+            </div>
+            <div>
+                <p class="label">Surviving a crash at 3 AM</p>
+                <p>In Night Shift, every workflow step is checkpointed with write-then-rename, and a supervisor resumes from saved memory. An automated test sends SIGKILL mid-run and checks that no finished work is redone.</p>
+            </div>
+            <div>
+                <p class="label">Backups you've actually restored</p>
+                <p>I supported AWS database backup and restore testing at SmartRecon. A backup only counts once a restore has been tested.</p>
+            </div>
+        </div>
+
+        <div class="code" role="region" aria-label="Illustrative code: k6 threshold that fails a run">
+            <div class="code-bar"><i></i><i></i><i></i><span>load-test.js · illustrative</span></div>
+<pre><span class="k">import</span> http <span class="k">from</span> <span class="s">"k6/http"</span>;
+
+<span class="k">export const</span> options = {
+  vus: <span class="s">20</span>,
+  duration: <span class="s">"1m"</span>,
+  thresholds: {
+    <span class="c">// the run fails, and the release is blocked, if this is breached</span>
+    http_req_duration: [<span class="s">"p(95)&lt;100"</span>],
+  },
+};
+
+<span class="k">export default function</span> () {
+  http.get(<span class="s">`</span>${__ENV.BASE_URL}<span class="s">/api/reconciliation/summary`</span>);
+}</pre>
+        </div>
+        <p class="code-note">Simplified example of a threshold-based gate; the endpoint name is illustrative.</p>
+    </article>
+
+    <div class="block">
+        <div class="block-title"><span class="eyebrow">On my writing list</span></div>
+        <ul class="writing">
+            <li>Django Channels and Redis in production</li>
+            <li>Multi-tenant event filtering with JSONB</li>
+            <li>Finding slow SQL with Grafana</li>
+            <li>Load-testing APIs with k6 thresholds</li>
+            <li>Moving from Supabase to AWS RDS</li>
+            <li>REST API design in Spring Boot</li>
+        </ul>
+    </div>
+</section>
+
+
+<!-- ================= 05 SKILLS ================= -->
+
+<section class="detail" id="skills" data-title="Skills" aria-labelledby="skills-title">
+    <header class="detail-head">
+        <p class="eyebrow">05 · Skills</p>
+        <h2 id="skills-title">My technical toolkit.</h2>
+        <p class="lede">Grouped by area and marked by how I've used each one, so it's clear what I've shipped to production and what I know from projects.</p>
+    </header>
+
+    <div class="block">
+        <div class="legend" aria-hidden="true">
+            <span><i class="lvl lvl-prod"></i>Used in production at work</span>
+            <span><i class="lvl lvl-proj"></i>Used in projects</span>
+            <span><i class="lvl lvl-fam"></i>Familiar</span>
+        </div>
+
+        <div class="skill-grid">
+            <div class="skill-card"><h3>Languages</h3><ul>
+                <li><i class="lvl lvl-prod" title="Production"></i>Python</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Java</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>SQL</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>TypeScript</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>JavaScript</li>
+            </ul></div>
+            <div class="skill-card"><h3>Backend</h3><ul>
+                <li><i class="lvl lvl-prod" title="Production"></i>Django</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Django REST Framework</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Django Channels</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>WebSockets</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Spring Boot</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>REST APIs</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>JPA / Hibernate</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>Node.js · Fastify</li>
+                <li><i class="lvl lvl-fam" title="Familiar"></i>Microservices</li>
+            </ul></div>
+            <div class="skill-card"><h3>Databases</h3><ul>
+                <li><i class="lvl lvl-prod" title="Production"></i>PostgreSQL</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>JSONB &amp; indexing</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Query optimization</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Redis</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Supabase</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>Prisma</li>
+                <li><i class="lvl lvl-fam" title="Familiar"></i>MySQL</li>
+                <li><i class="lvl lvl-fam" title="Familiar"></i>MongoDB</li>
+            </ul></div>
+            <div class="skill-card"><h3>Cloud &amp; infrastructure</h3><ul>
+                <li><i class="lvl lvl-prod" title="Production"></i>AWS RDS</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>AWS EC2</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Linux</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Render</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>Docker</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>GitHub Actions</li>
+                <li><i class="lvl lvl-fam" title="Familiar"></i>Jenkins</li>
+            </ul></div>
+            <div class="skill-card"><h3>Testing &amp; monitoring</h3><ul>
+                <li><i class="lvl lvl-prod" title="Production"></i>Grafana</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>k6 load testing</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Postman / API testing</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>SonarQube</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Root cause analysis</li>
+            </ul></div>
+            <div class="skill-card"><h3>Frontend, AI &amp; tools</h3><ul>
+                <li><i class="lvl lvl-proj" title="Projects"></i>React</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>Next.js</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>Tailwind CSS</li>
+                <li><i class="lvl lvl-fam" title="Familiar"></i>Angular</li>
+                <li><i class="lvl lvl-proj" title="Projects"></i>AI agents (Omega, Tirion)</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Git &amp; GitHub</li>
+                <li><i class="lvl lvl-prod" title="Production"></i>Maven</li>
+            </ul></div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= 06 CONTACT ================= -->
+
+<section class="detail" id="contact" data-title="Contact" aria-labelledby="contact-title">
+    <header class="detail-head">
+        <p class="eyebrow">06 · Contact</p>
+        <h2 id="contact-title">Have an interesting engineering challenge? Let's talk.</h2>
+        <p class="lede">Email is the fastest way to reach me. I'm based in Hyderabad, India.</p>
+    </header>
+
+    <div class="block contact-hero">
+        <div>
+            <div class="hero-actions" style="margin-top:0">
+                <a class="btn btn-primary" href="mailto:shreyabhattacharya291001@gmail.com?subject=Engineering%20opportunity">Email me <span class="arr arr-r" aria-hidden="true">→</span></a>
+                <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1-Bsmh-mNyafBIy4c-cueNoknMFwsHDsT" target="_blank" rel="noopener">Download resume <span class="arr arr-ne" aria-hidden="true">↗</span></a>
+            </div>
+
+            <ul class="contact-rows" style="margin-top:22px">
+                <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Engineering%20opportunity">Email <span>shreyabhattacharya291001@gmail.com</span></a></li>
+                <li><a href="https://www.linkedin.com/in/sbh29/" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/sbh29</span></a></li>
+                <li><a href="https://github.com/sb109201" target="_blank" rel="noopener">GitHub <span>github.com/sb109201</span></a></li>
+                <li><a href="https://drive.google.com/file/d/1-Bsmh-mNyafBIy4c-cueNoknMFwsHDsT/view?usp=drivesdk" target="_blank" rel="noopener">Resume <span>View PDF</span></a></li>
+                <li><a href="https://www.google.com/maps/place/Hyderabad" target="_blank" rel="noopener">Location <span>Hyderabad, India</span></a></li>
+            </ul>
+        </div>
+
+        <div>
+            <p class="label">Opportunities I'm interested in</p>
+            <ul class="pref-grid">
+                <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Full-time%20opportunity">Full-time <span>Email ↗</span></a></li>
+                <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Part-time%20opportunity">Part-time <span>Email ↗</span></a></li>
+                <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Remote%20opportunity">Remote <span>Email ↗</span></a></li>
+                <li><a href="mailto:shreyabhattacharya291001@gmail.com?subject=Contract%20opportunity">Contract <span>Email ↗</span></a></li>
+            </ul>
+            <p class="code-note" style="margin-top:12px">These are the kinds of roles I'm open to, not a statement of availability or work authorization for any specific country.</p>
+        </div>
+    </div>
+</section>
+
+</div>
+
+
+<footer class="site-footer">
+    <div class="wrap">
+        <span>© <span id="year">2026</span> Shreya Bhattacharya · Hyderabad, India</span>
+        <span class="footer-links">
+            <a href="mailto:shreyabhattacharya291001@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/sbh29/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/sb109201" target="_blank" rel="noopener">GitHub</a>
+        </span>
+    </div>
 </footer>
-<script>
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("show");
-        }
-      });
-    },
-    {
-      threshold: 0.15,
-    }
-  );
-
-  document.querySelectorAll(
-    ".card, .title, .skill"
-  ).forEach((element) => {
-    element.classList.add("hidden");
-    observer.observe(element);
-  });
-</script>
-<script>
-    const revealElements = document.querySelectorAll(
-        "section, .card, .skill"
-    );
-
-    revealElements.forEach((element) => {
-        element.classList.add("reveal");
-    });
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("active");
-                }
-            });
-        },
-        {
-            threshold: 0.15
-        }
-    );
-
-    revealElements.forEach((element) => {
-        observer.observe(element);
-    });
-</script>
-<script>
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-
-            entries.forEach((entry) => {
-
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("active");
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.15
-        }
-    );
 
 
-    document.querySelectorAll(
-        "#about, #experience, #projects, #skills, #certifications, #education, #achievements, #contact"
-    ).forEach((section) => {
+<!-- ================= THE OVERLAY (one reusable dialog) ================= -->
 
-        section.classList.add("reveal");
-        observer.observe(section);
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-panel">
+        <div class="sheet-bar">
+            <div class="sheet-crumb">
+                <span class="sheet-count" id="sheet-count">01 / 06</span>
+                <span class="sheet-title" id="sheet-title">About</span>
+            </div>
+            <ol class="sheet-dots" id="sheet-dots" aria-label="Sections"></ol>
+            <button class="icon-btn" type="button" data-prev aria-label="Previous section">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button class="icon-btn" type="button" data-next aria-label="Next section">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+            <button class="icon-btn" type="button" data-close aria-label="Close and return to overview">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </button>
+        </div>
 
-    });
+        <div class="sheet-body" id="sheet-body" tabindex="-1">
+            <div id="sheet-slot"></div>
+            <div class="sheet-foot">
+                <button class="btn prev" type="button" data-prev><span><small>Previous</small><span class="foot-label">About</span></span></button>
+                <button class="btn btn-ghost overview-btn" type="button" data-close>← Back to overview</button>
+                <button class="btn next" type="button" data-next><span><small>Next</small><span class="foot-label">Experience</span></span></button>
+            </div>
+        </div>
+    </div>
+</dialog>
 
-</script>
-<script>
-
-    window.addEventListener("load", () => {
-        window.scrollTo(0, 0);
-    });
-
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-
-            entries.forEach((entry) => {
-
-                if (entry.isIntersecting) {
-                    entry.target.classList.add("active");
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.15
-        }
-    );
-
-
-    document.querySelectorAll(
-        "#about, #experience, #projects, #skills, #certifications, #education, #achievements, #contact"
-    ).forEach((section) => {
-
-        section.classList.add("reveal");
-        observer.observe(section);
-
-    });
-
-</script>
 </body>
 </html>
