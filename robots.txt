@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sb109201.github.io/Updated_Portfolio/sitemap.xml
